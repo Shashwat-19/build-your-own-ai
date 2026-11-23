@@ -182,7 +182,7 @@ Not sure where to begin? Follow the stack from the bottom up:
 
 * [**Python**: _Understanding and coding the KV cache from scratch_](https://magazine.sebastianraschka.com/p/coding-the-kv-cache-in-llms) ⭐ · Intermediate · 2h
 * [**Explainer**: _A Visual Guide to Quantization_](https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-quantization) · Intermediate · 1h
-* [**Python**: _gpt-fast: fast transformer inference in under 1,000 lines of PyTorch_](https://github.com/pytorch-labs/gpt-fast) · Advanced
+* [**Python**: _gpt-fast: fast transformer inference in under 1,000 lines of PyTorch_](https://github.com/meta-pytorch/gpt-fast) · Advanced
 * [**Python**: _nano-vllm: a lightweight vLLM built from scratch_](https://github.com/GeeeekExplorer/nano-vllm) · Advanced
 
 ## Vision, Audio & Generative Models
@@ -224,7 +224,7 @@ Not sure where to begin? Follow the stack from the bottom up:
 * [**Python**: _Generative Adversarial Networks (Dive into Deep Learning, 20.1): a first GAN on toy data_](https://d2l.ai/chapter_generative-adversarial-networks/gan.html) ⭐ · Intermediate · 2h
 * [**Python**: _From Scratch: Generative Adversarial Networks, implementing the original paper on MNIST_](https://ym2132.github.io/GenerativeAdversarialNetworks_Goodfellow) · Intermediate · 2h
 * [**Python**: _Deep Convolutional GANs (Dive into Deep Learning, 20.2)_](https://d2l.ai/chapter_generative-adversarial-networks/dcgan.html) · Intermediate · 2h
-* [**Python**: _DCGAN tutorial: generate faces with PyTorch_](https://pytorch.org/tutorials/beginner/dcgan_faces_tutorial.html) · Intermediate · 3h
+* [**Python**: _DCGAN tutorial: generate faces with PyTorch_](https://docs.pytorch.org/tutorials/beginner/dcgan_faces_tutorial.html) · Intermediate · 3h
 * [**Python**: _PyTorch-GAN: short implementations of many GAN variants (no longer maintained)_](https://github.com/eriklindernoren/PyTorch-GAN) · Intermediate
 
 ### Build your own Speech Recognition
@@ -237,7 +237,7 @@ Not sure where to begin? Follow the stack from the bottom up:
 
 * [**Python**: _Spinning Up in Deep RL_](https://spinningup.openai.com/) · Intermediate
 * [**Python**: _Hugging Face Deep RL Course_](https://huggingface.co/learn/deep-rl-course) ⭐ · Beginner
-* [**Python**: _Reinforcement Learning (DQN) tutorial_](https://pytorch.org/tutorials/intermediate/reinforcement_q_learning.html) · Intermediate · 2h
+* [**Python**: _Reinforcement Learning (DQN) tutorial_](https://docs.pytorch.org/tutorials/intermediate/reinforcement_q_learning.html) · Intermediate · 2h
 * [**Python**: _CleanRL: single-file implementations of PPO, DQN, SAC and more_](https://github.com/vwxyzjn/cleanrl) · Intermediate
 
 ### Build your own AlphaZero
@@ -259,7 +259,7 @@ Not sure where to begin? Follow the stack from the bottom up:
 ### Build your own RAG System
 
 * [**Python**: _RAG From Scratch_](https://github.com/langchain-ai/rag-from-scratch) ⭐ · Beginner
-* [**Explainer**: _Introducing Contextual Retrieval_](https://www.anthropic.com/news/contextual-retrieval) · Intermediate · 1h
+* [**Explainer**: _Introducing Contextual Retrieval_](https://www.anthropic.com/research/contextual-retrieval) · Intermediate · 1h
 * [**Python**: _RAG Techniques: 30+ advanced retrieval techniques as notebooks_](https://github.com/NirDiamant/RAG_Techniques) · Intermediate
 * [**Python**: _nano-graphrag: a simple, hackable GraphRAG_](https://github.com/gusye1234/nano-graphrag) · Advanced
 
@@ -267,22 +267,22 @@ Not sure where to begin? Follow the stack from the bottom up:
 
 ### Build your own AI Agent
 
-* [**Explainer**: _Building Effective Agents_](https://www.anthropic.com/engineering/building-effective-agents) · Beginner · 1h
+* [**Explainer**: _Building Effective Agents_](https://www.anthropic.com/research/building-effective-agents) · Beginner · 1h
 * [**Explainer**: _LLM Powered Autonomous Agents_](https://lilianweng.github.io/posts/2023-06-23-agent/) · Intermediate · 2h
 * [**Python**: _A simple Python implementation of the ReAct pattern_](https://til.simonwillison.net/llms/python-react-pattern) ⭐ · Beginner · 1h
 
 ### Build your own Coding Agent
 
-* [**Go**: _How to Build an Agent_](https://ampcode.com/how-to-build-an-agent) ⭐ · Beginner · 3h
+* [**Go**: _How to Build an Agent_](https://ampcode.com/notes/how-to-build-an-agent) ⭐ · Beginner · 3h
 * [**Python**: _mini-swe-agent: a 100-line agent that solves GitHub issues_](https://github.com/SWE-agent/mini-swe-agent) · Intermediate
 
 ### Build your own Multi-Agent System
 
-* [**Explainer**: _How we built our multi-agent research system_](https://www.anthropic.com/engineering/multi-agent-research-system) · Intermediate · 1h
+* [**Explainer**: _How we built our multi-agent research system_](https://www.anthropic.com/research/multi-agent-research-system) · Intermediate · 1h
 * [**Python**: _How to Build Your First Multi-Agent AI System: three agents in plain Python, then the same in LangGraph_](https://www.freecodecamp.org/news/how-to-build-your-first-multi-agent-ai-system-in-python-and-langgraph) ⭐ · Beginner · 1h
 * [**Python**: _Orchestrator-workers: a lead model splits the task and hands parts to worker calls_](https://github.com/anthropics/claude-cookbooks/blob/main/patterns/agents/orchestrator_workers.ipynb) · Intermediate · 1h
 * [**Python**: _Orchestrating Agents: Routines and Handoffs, the ideas behind Swarm on the raw API_](https://developers.openai.com/cookbook/examples/orchestrating_agents) · Intermediate · 2h
-* [**Python**: _Swarm: educational framework for agent handoffs_](https://github.com/openai/swarm) · Intermediate
+* [**Python**: _Swarm: educational framework for agent handoffs (superseded by the OpenAI Agents SDK; read it for the ideas)_](https://github.com/openai/swarm) · Intermediate
 
 ### Build your own MCP Server
 
@@ -323,7 +323,7 @@ Free, end-to-end curricula for when you want structure rather than a single proj
 * [**Stanford CS336: Language Modeling from Scratch**](https://cs336.stanford.edu/) · Advanced
 * [**Stanford CS231n: Deep Learning for Computer Vision**](https://cs231n.github.io/) · Intermediate
 * [**Stanford CS224n: NLP with Deep Learning**](https://web.stanford.edu/class/cs224n/) · Intermediate
-* [**MIT 6.S191: Introduction to Deep Learning**](http://introtodeeplearning.com/) `[video]` · Beginner
+* [**MIT 6.S191: Introduction to Deep Learning**](https://introtodeeplearning.com/) `[video]` · Beginner
 * [**fast.ai: Practical Deep Learning for Coders**](https://course.fast.ai/) `[video]` · Beginner
 * [**Dive into Deep Learning**](https://d2l.ai/): interactive book with code in PyTorch, JAX and TensorFlow · Beginner
 
@@ -355,7 +355,7 @@ Once you have built a small version, these are the production frameworks, librar
 
 ### Vision and audio
 
-* [**Python**: _TorchVision object detection fine-tuning tutorial_](https://pytorch.org/tutorials/intermediate/torchvision_tutorial.html)
+* [**Python**: _TorchVision object detection fine-tuning tutorial_](https://docs.pytorch.org/tutorials/intermediate/torchvision_tutorial.html)
 * [**Python**: _Hugging Face Audio Course_](https://huggingface.co/learn/audio-course)
 
 ### Agent frameworks
