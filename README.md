@@ -71,6 +71,8 @@ Not sure where to begin? Follow the stack from the bottom up:
 * [Coding Agent](#build-your-own-coding-agent)
 * [Multi-Agent System](#build-your-own-multi-agent-system)
 * [MCP Server](#build-your-own-mcp-server)
+* [Browser Agent](#build-your-own-browser-agent)
+* [Agent Memory](#build-your-own-agent-memory)
 
 **Shipping It**
 * [Evaluation Harness](#build-your-own-evaluation-harness)
@@ -189,11 +191,18 @@ Not sure where to begin? Follow the stack from the bottom up:
 
 ### Build your own Vision Transformer
 
+* [**Python**: _Transformers for Vision (Dive into Deep Learning, 11.8): patch embedding and ViT block by block_](https://d2l.ai/chapter_attention-mechanisms-and-transformers/vision-transformer.html)
+* [**Python**: _ViT model from scratch: the paper implemented step by step in PyTorch_](https://lijiaqi.github.io/blog/2022-05-21-vit/)
+* [**Python**: _Vision Transformer from Scratch in PyTorch: a small, commented ViT for MNIST and CIFAR_](https://github.com/s-chh/PyTorch-Scratch-Vision-Transformer-ViT)
+* [**Python**: _UvA DL Tutorial 15: Vision Transformers, built and trained on CIFAR-10_](https://uvadlc-notebooks.readthedocs.io/en/latest/tutorial_notebooks/tutorial15/Vision_Transformer.html)
 * [**Python**: _vit-pytorch: Vision Transformer and its variants in PyTorch_](https://github.com/lucidrains/vit-pytorch)
 
 ### Build your own CLIP
 
 * [**Python**: _A simple PyTorch implementation of OpenAI CLIP_](https://github.com/moein-shariatnia/OpenAI-CLIP)
+* [**Python**: _Building CLIP From Scratch: image and text encoders plus contrastive loss, trained on Flickr captions_](https://ankitamungalpara.github.io/docs/generative-ai/2025-02-21-clip-from-scratch.html)
+* [**Python**: _Training a CLIP Model from Scratch for Text-to-Image Retrieval_](https://learnopencv.com/clip-model/)
+* [**Python**: _The Annotated CLIP (Part 2): the model and training code, explained line by line_](https://amaarora.github.io/posts/2023-03-11_Understanding_CLIP_part_2.html)
 
 ### Build your own Vision-Language Model
 
@@ -210,7 +219,11 @@ Not sure where to begin? Follow the stack from the bottom up:
 
 ### Build your own GAN
 
+* [**Python**: _Generative Adversarial Networks (Dive into Deep Learning, 20.1): a first GAN on toy data_](https://d2l.ai/chapter_generative-adversarial-networks/gan.html)
+* [**Python**: _From Scratch: Generative Adversarial Networks, implementing the original paper on MNIST_](https://ym2132.github.io/GenerativeAdversarialNetworks_Goodfellow)
+* [**Python**: _Deep Convolutional GANs (Dive into Deep Learning, 20.2)_](https://d2l.ai/chapter_generative-adversarial-networks/dcgan.html)
 * [**Python**: _DCGAN tutorial: generate faces with PyTorch_](https://pytorch.org/tutorials/beginner/dcgan_faces_tutorial.html)
+* [**Python**: _PyTorch-GAN: short implementations of many GAN variants (no longer maintained)_](https://github.com/eriklindernoren/PyTorch-GAN)
 
 ### Build your own Speech Recognition
 
@@ -235,6 +248,10 @@ Not sure where to begin? Follow the stack from the bottom up:
 ### Build your own Vector Database
 
 * [**Explainer**: _Hierarchical Navigable Small Worlds (HNSW)_](https://www.pinecone.io/learn/series/faiss/hnsw/)
+* [**Python**: _Hierarchical Navigable Small Worlds: a basic HNSW index in NumPy_](https://fzliu.github.io/blog/hierarchical-navigable-small-worlds)
+* [**Python**: _Locality Sensitive Hashing: shingling, MinHash and banding in plain Python_](https://www.pinecone.io/learn/series/faiss/locality-sensitive-hashing/)
+* [**Python**: _Product Quantization: compress vectors by hand, then with Faiss_](https://www.pinecone.io/learn/series/faiss/product-quantization/)
+* [**Python**: _Building a Vector Search Engine from Scratch: flat, IVF and HNSW indexes in NumPy_](https://dev.to/hajirufai/building-a-vector-search-engine-from-scratch-in-python-flat-ivf-hnsw-1kb9)
 * [**C++**: _hnswlib: header-only HNSW you can read in an afternoon_](https://github.com/nmslib/hnswlib)
 
 ### Build your own RAG System
@@ -260,12 +277,27 @@ Not sure where to begin? Follow the stack from the bottom up:
 ### Build your own Multi-Agent System
 
 * [**Explainer**: _How we built our multi-agent research system_](https://www.anthropic.com/engineering/multi-agent-research-system)
+* [**Python**: _How to Build Your First Multi-Agent AI System: three agents in plain Python, then the same in LangGraph_](https://www.freecodecamp.org/news/how-to-build-your-first-multi-agent-ai-system-in-python-and-langgraph)
+* [**Python**: _Orchestrator-workers: a lead model splits the task and hands parts to worker calls_](https://github.com/anthropics/claude-cookbooks/blob/main/patterns/agents/orchestrator_workers.ipynb)
+* [**Python**: _Orchestrating Agents: Routines and Handoffs, the ideas behind Swarm on the raw API_](https://developers.openai.com/cookbook/examples/orchestrating_agents)
 * [**Python**: _Swarm: educational framework for agent handoffs_](https://github.com/openai/swarm)
 
 ### Build your own MCP Server
 
 * [**Python/TypeScript**: _Build an MCP server (official quickstart)_](https://modelcontextprotocol.io/quickstart/server)
 * [**Python/TypeScript**: _Reference MCP servers_](https://github.com/modelcontextprotocol/servers)
+
+### Build your own Browser Agent
+
+* [**Python**: _How to Build an AI Agent That Can Browse the Web: a Playwright controller and agent loop from scratch_](https://dev.to/trismegistus/how-to-build-an-ai-agent-that-can-browse-the-web-and-extract-data-1d3c)
+* [**Python**: _Claude browser-use demo: a minimal reference browser tool and agent loop on Playwright_](https://github.com/anthropics/claude-quickstarts/tree/main/browser-use-demo)
+* [**Python**: _WebVoyager: the research code for a web agent that reads screenshots and page elements_](https://github.com/MinorJerry/WebVoyager)
+
+### Build your own Agent Memory
+
+* [**Explainer**: _Effective context engineering for AI agents: compaction, note-taking and sub-agents_](https://www.anthropic.com/research/effective-context-engineering-for-ai-agents)
+* [**Python**: _Build AI Agent Memory From Scratch: a short-term window plus embedding recall of old chats_](https://dev.to/zachary62/build-ai-agent-memory-from-scratch-tutorial-for-dummies-47ma)
+* [**Python**: _Memory Systems for Agents: episodic log, vector recall, compaction and reflection from scratch_](https://prakashkagitha.github.io/llm-stack-book/08-agents-harness/05-agent-memory.html)
 
 ## Shipping It
 
