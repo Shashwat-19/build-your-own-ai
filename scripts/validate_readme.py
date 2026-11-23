@@ -8,6 +8,8 @@ Checks:
   3. Every Contents / "Where to start" anchor resolves to a heading.
   4. Every `### Build your own ...` section is listed in Contents.
   5. No empty sections.
+  6. Optional tags after an entry read ` ⭐ · Difficulty · Nh`, and each
+     `### Build your own ...` section and Full Courses has exactly one ⭐.
 
 Exit code 1 on any error. Warnings (non-HTTPS links) do not fail the run.
 Usage: python3 scripts/validate_readme.py [path/to/README.md]
@@ -26,6 +28,8 @@ ENTRY = re.compile(
 # Full-course lines use a different shape: * [**Title**](url): description
 COURSE = re.compile(r"^\* \[\*\*(?P<title>[^*]+)\*\*\]\((?P<url>https?://[^)\s]+)\)")
 USE_SECTION = "Then use the real thing"
+TAIL = re.compile(r"^(?: ⭐)?(?: · (?:Beginner|Intermediate|Advanced))?(?: · \d+h)?$")
+STAR = "⭐"
 HEADING = re.compile(r"^(#{2,3}) (.+?)\s*$")
 ANCHOR_LINK = re.compile(r"\]\(#([^)]+)\)")
 
@@ -47,6 +51,7 @@ def main(path: str) -> int:
     in_resources = False
     in_courses = False
     section_counts: Counter[str] = Counter()
+    star_counts: Counter[str] = Counter()
     current: str | None = None
 
     for no, line in enumerate(lines, 1):
@@ -73,6 +78,7 @@ def main(path: str) -> int:
             else:
                 urls.append(c.group("url"))
                 section_counts[current] += 1
+                star_counts[current] += line.count(STAR)
             continue
 
         if in_resources:
@@ -85,6 +91,9 @@ def main(path: str) -> int:
             url = e.group("url")
             urls.append(url)
             section_counts[current] += 1
+            star_counts[current] += line.count(STAR)
+            if not TAIL.match(e.group("tail")):
+                errors.append(f"L{no}: bad tags (want ` ⭐ · Beginner|Intermediate|Advanced · Nh`): {e.group('tail')!r}")
             if url.startswith("http://"):
                 warnings.append(f"L{no}: non-HTTPS link: {url}")
 
@@ -112,6 +121,10 @@ def main(path: str) -> int:
             errors.append(f"L{no}: section '{title}' missing from Contents")
         if section_counts[title] == 0:
             errors.append(f"L{no}: section '{title}' has no entries")
+        if star_counts[title] != 1:
+            errors.append(f"L{no}: section '{title}' needs exactly one {STAR} (has {star_counts[title]})")
+    if section_counts["Full Courses"] and star_counts["Full Courses"] != 1:
+        errors.append(f"Full Courses needs exactly one {STAR} (has {star_counts['Full Courses']})")
 
     for w in warnings:
         print(f"warning: {w}")
