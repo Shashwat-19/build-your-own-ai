@@ -3,6 +3,7 @@
 
 Checks:
   1. Every resource line matches: * [**Language**: _Title_](https://url) [`[video]`]
+     (in `### Build your own ...` sections and in "Then use the real thing").
   2. No duplicate URLs.
   3. Every Contents / "Where to start" anchor resolves to a heading.
   4. Every `### Build your own ...` section is listed in Contents.
@@ -24,6 +25,7 @@ ENTRY = re.compile(
 )
 # Full-course lines use a different shape: * [**Title**](url): description
 COURSE = re.compile(r"^\* \[\*\*(?P<title>[^*]+)\*\*\]\((?P<url>https?://[^)\s]+)\)")
+USE_SECTION = "Then use the real thing"
 HEADING = re.compile(r"^(#{2,3}) (.+?)\s*$")
 ANCHOR_LINK = re.compile(r"\]\(#([^)]+)\)")
 
@@ -57,7 +59,8 @@ def main(path: str) -> int:
                 sections.append((m.group(2), no))
                 in_resources = True
             elif m.group(1) == "##" and not in_courses:
-                in_resources = False
+                # the "use" section holds tools, in the same entry format
+                in_resources = m.group(2).strip() == USE_SECTION
             continue
 
         if not line.startswith("* ["):

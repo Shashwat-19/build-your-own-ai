@@ -4,7 +4,7 @@
 
 **Learn AI, LLMs and agents by building them from scratch.**
 
-A curated, free and open-source list of step-by-step guides for recreating the AI systems you use every day: from a 100-line autograd engine to a GPT, a RAG pipeline and a coding agent.
+A curated, free and open-source list of step-by-step guides and small, readable codebases for recreating the AI systems you use every day: from a 100-line autograd engine to a GPT, a RAG pipeline and a coding agent. Production frameworks that you use rather than build are kept apart at the end, under [Then use the real thing](#then-use-the-real-thing).
 
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
@@ -71,14 +71,12 @@ Not sure where to begin? Follow the stack from the bottom up:
 * [Coding Agent](#build-your-own-coding-agent)
 * [Multi-Agent System](#build-your-own-multi-agent-system)
 * [MCP Server](#build-your-own-mcp-server)
-* [Browser Agent](#build-your-own-browser-agent)
-* [Agent Memory](#build-your-own-agent-memory)
 
 **Shipping It**
 * [Evaluation Harness](#build-your-own-evaluation-harness)
 * [Production ML System](#build-your-own-production-ml-system)
 
-**[Full Courses](#full-courses)** · **[Contributing](#contributing)**
+**[Full Courses](#full-courses)** · **[Then use the real thing](#then-use-the-real-thing)** · **[Contributing](#contributing)**
 
 ---
 
@@ -96,7 +94,6 @@ Not sure where to begin? Follow the stack from the bottom up:
 * [**Python**: _micrograd: a tiny scalar-valued autograd engine_](https://github.com/karpathy/micrograd)
 * [**Python**: _MiniTorch: a DIY teaching library for machine learning engineers_](https://minitorch.github.io/)
 * [**Python**: _Autodidax: JAX core from scratch_](https://docs.jax.dev/en/latest/autodidax.html)
-* [**Python**: _tinygrad: a deep learning framework you can read end to end_](https://github.com/tinygrad/tinygrad)
 
 ### Build your own Tensor Library & GPU Kernels
 
@@ -123,7 +120,6 @@ Not sure where to begin? Follow the stack from the bottom up:
 ### Build your own Word Embeddings
 
 * [**Explainer**: _The Illustrated Word2vec_](https://jalammar.github.io/illustrated-word2vec/)
-* [**Python**: _Sentence Transformers: training embedding models_](https://sbert.net/docs/sentence_transformer/training_overview.html)
 
 ### Build your own Transformer
 
@@ -167,7 +163,6 @@ Not sure where to begin? Follow the stack from the bottom up:
 * [**Python**: _Classification and instruction fine-tuning (Build a LLM From Scratch, ch. 6–7)_](https://github.com/rasbt/LLMs-from-scratch/tree/main/ch07)
 * [**Python**: _LoRA from scratch (Build a LLM From Scratch, appendix E)_](https://github.com/rasbt/LLMs-from-scratch/tree/main/appendix-E)
 * [**Python**: _LoRA: the reference implementation from the paper authors_](https://github.com/microsoft/LoRA)
-* [**Python**: _Unsloth notebooks: free Colab fine-tuning recipes_](https://github.com/unslothai/notebooks)
 
 ### Build your own RLHF & Reasoning Model
 
@@ -175,9 +170,7 @@ Not sure where to begin? Follow the stack from the bottom up:
 * [**Explainer**: _The RLHF Book_](https://rlhfbook.com/)
 * [**Python**: _Direct Preference Optimization from scratch_](https://github.com/rasbt/LLMs-from-scratch/tree/main/ch07/04_preference-tuning-with-dpo)
 * [**Python**: _Build a Reasoning Model (From Scratch)_](https://github.com/rasbt/reasoning-from-scratch)
-* [**Python**: _TinyZero: reproduce DeepSeek R1-Zero's "aha moment" for under $30_](https://github.com/Jiayi-Pan/TinyZero)
 * [**Python**: _simple_GRPO: a minimal GRPO implementation_](https://github.com/lsdefine/simple_GRPO)
-* [**Python**: _Open R1: a fully open reproduction of DeepSeek-R1_](https://github.com/huggingface/open-r1)
 
 ## Inference
 
@@ -187,14 +180,12 @@ Not sure where to begin? Follow the stack from the bottom up:
 * [**Explainer**: _A Visual Guide to Quantization_](https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-quantization)
 * [**Python**: _gpt-fast: fast transformer inference in under 1,000 lines of PyTorch_](https://github.com/pytorch-labs/gpt-fast)
 * [**Python**: _nano-vllm: a lightweight vLLM built from scratch_](https://github.com/GeeeekExplorer/nano-vllm)
-* [**C++**: _llama.cpp: LLM inference in C/C++_](https://github.com/ggml-org/llama.cpp)
 
 ## Vision, Audio & Generative Models
 
 ### Build your own Object Detector
 
 * [**Python**: _YOLOv3 from scratch in PyTorch_](https://github.com/aladdinpersson/Machine-Learning-Collection/tree/master/ML/Pytorch/object_detection/YOLOv3)
-* [**Python**: _TorchVision object detection fine-tuning tutorial_](https://pytorch.org/tutorials/intermediate/torchvision_tutorial.html)
 
 ### Build your own Vision Transformer
 
@@ -224,8 +215,6 @@ Not sure where to begin? Follow the stack from the bottom up:
 ### Build your own Speech Recognition
 
 * [**Python**: _Whisper: OpenAI's reference implementation_](https://github.com/openai/whisper)
-* [**C++**: _whisper.cpp: Whisper inference in plain C/C++_](https://github.com/ggml-org/whisper.cpp)
-* [**Python**: _Hugging Face Audio Course_](https://huggingface.co/learn/audio-course)
 
 ## Reinforcement Learning
 
@@ -254,7 +243,6 @@ Not sure where to begin? Follow the stack from the bottom up:
 * [**Explainer**: _Introducing Contextual Retrieval_](https://www.anthropic.com/news/contextual-retrieval)
 * [**Python**: _RAG Techniques: 30+ advanced retrieval techniques as notebooks_](https://github.com/NirDiamant/RAG_Techniques)
 * [**Python**: _nano-graphrag: a simple, hackable GraphRAG_](https://github.com/gusye1234/nano-graphrag)
-* [**Python**: _GraphRAG: Microsoft's graph-based RAG_](https://github.com/microsoft/graphrag)
 
 ## Agents
 
@@ -263,49 +251,27 @@ Not sure where to begin? Follow the stack from the bottom up:
 * [**Explainer**: _Building Effective Agents_](https://www.anthropic.com/engineering/building-effective-agents)
 * [**Explainer**: _LLM Powered Autonomous Agents_](https://lilianweng.github.io/posts/2023-06-23-agent/)
 * [**Python**: _A simple Python implementation of the ReAct pattern_](https://til.simonwillison.net/llms/python-react-pattern)
-* [**Python**: _Hugging Face Agents Course_](https://huggingface.co/learn/agents-course)
-* [**Python**: _smolagents: agents that think in code_](https://github.com/huggingface/smolagents)
-* [**Python**: _AI Agents for Beginners (Microsoft)_](https://github.com/microsoft/ai-agents-for-beginners)
-* [**Python**: _GenAI Agents: tutorials from simple to advanced_](https://github.com/NirDiamant/GenAI_Agents)
 
 ### Build your own Coding Agent
 
 * [**Go**: _How to Build an Agent_](https://ampcode.com/how-to-build-an-agent)
 * [**Python**: _mini-swe-agent: a 100-line agent that solves GitHub issues_](https://github.com/SWE-agent/mini-swe-agent)
-* [**Python**: _SWE-agent: the full research system_](https://github.com/SWE-agent/SWE-agent)
 
 ### Build your own Multi-Agent System
 
 * [**Explainer**: _How we built our multi-agent research system_](https://www.anthropic.com/engineering/multi-agent-research-system)
 * [**Python**: _Swarm: educational framework for agent handoffs_](https://github.com/openai/swarm)
-* [**Python**: _OpenAI Agents SDK_](https://github.com/openai/openai-agents-python)
-* [**Python**: _AutoGen_](https://github.com/microsoft/autogen)
 
 ### Build your own MCP Server
 
 * [**Python/TypeScript**: _Build an MCP server (official quickstart)_](https://modelcontextprotocol.io/quickstart/server)
-* [**Python**: _MCP Python SDK_](https://github.com/modelcontextprotocol/python-sdk)
-* [**TypeScript**: _MCP TypeScript SDK_](https://github.com/modelcontextprotocol/typescript-sdk)
 * [**Python/TypeScript**: _Reference MCP servers_](https://github.com/modelcontextprotocol/servers)
-
-### Build your own Browser Agent
-
-* [**Python**: _browser-use: make websites accessible to AI agents_](https://github.com/browser-use/browser-use)
-
-### Build your own Agent Memory
-
-* [**Python**: _Letta (MemGPT): stateful agents with self-editing memory_](https://github.com/letta-ai/letta)
-* [**Python**: _mem0: a memory layer for AI agents_](https://github.com/mem0ai/mem0)
 
 ## Shipping It
 
 ### Build your own Evaluation Harness
 
 * [**Explainer**: _Your AI Product Needs Evals_](https://hamel.dev/blog/posts/evals/)
-* [**Python**: _Inspect: the UK AI Security Institute's eval framework_](https://github.com/UKGovernmentBEIS/inspect_ai)
-* [**Python**: _lm-evaluation-harness_](https://github.com/EleutherAI/lm-evaluation-harness)
-* [**Python**: _OpenAI Evals_](https://github.com/openai/evals)
-* [**TypeScript**: _promptfoo: test and red-team LLM apps_](https://github.com/promptfoo/promptfoo)
 
 ### Build your own Production ML System
 
@@ -326,9 +292,71 @@ Free, end-to-end curricula for when you want structure rather than a single proj
 * [**MIT 6.S191: Introduction to Deep Learning**](http://introtodeeplearning.com/) `[video]`
 * [**fast.ai: Practical Deep Learning for Coders**](https://course.fast.ai/) `[video]`
 * [**Dive into Deep Learning**](https://d2l.ai/): interactive book with code in PyTorch, JAX and TensorFlow
-* [**Hugging Face LLM Course**](https://huggingface.co/learn/llm-course)
-* [**Anthropic Courses**](https://github.com/anthropics/courses): prompt engineering, tool use, real-world prompting
-* [**Claude Cookbooks**](https://github.com/anthropics/claude-cookbooks): runnable recipes for RAG, tool use and agents
+
+---
+
+## Then use the real thing
+
+Once you have built a small version, these are the production frameworks, libraries and courses worth knowing. They teach you to use a tool rather than build one, so they sit outside the main list.
+
+### Deep learning frameworks
+
+* [**Python**: _tinygrad: a minimalist deep learning framework, now too large to read in one sitting_](https://github.com/tinygrad/tinygrad)
+
+### Training, fine-tuning and RL
+
+* [**Python**: _Unsloth notebooks: free Colab fine-tuning recipes_](https://github.com/unslothai/notebooks)
+* [**Python**: _Open R1: a fully open reproduction of DeepSeek-R1_](https://github.com/huggingface/open-r1)
+* [**Python**: _TinyZero: reproduce DeepSeek R1-Zero's "aha moment" for under $30 (deprecated by its authors in favour of veRL)_](https://github.com/Jiayi-Pan/TinyZero)
+
+### Inference engines
+
+* [**C++**: _llama.cpp: LLM inference in C/C++_](https://github.com/ggml-org/llama.cpp)
+* [**C++**: _whisper.cpp: Whisper inference in plain C/C++_](https://github.com/ggml-org/whisper.cpp)
+
+### Embeddings and retrieval
+
+* [**Python**: _Sentence Transformers: training embedding models_](https://sbert.net/docs/sentence_transformer/training_overview.html)
+* [**Python**: _GraphRAG: Microsoft's graph-based RAG_](https://github.com/microsoft/graphrag)
+
+### Vision and audio
+
+* [**Python**: _TorchVision object detection fine-tuning tutorial_](https://pytorch.org/tutorials/intermediate/torchvision_tutorial.html)
+* [**Python**: _Hugging Face Audio Course_](https://huggingface.co/learn/audio-course)
+
+### Agent frameworks
+
+* [**Python**: _smolagents: agents that think in code_](https://github.com/huggingface/smolagents)
+* [**Python**: _OpenAI Agents SDK_](https://github.com/openai/openai-agents-python)
+* [**Python**: _AutoGen (archived; Microsoft points new users to Agent Framework)_](https://github.com/microsoft/autogen)
+* [**Python**: _SWE-agent: the full research system_](https://github.com/SWE-agent/SWE-agent)
+* [**Python**: _browser-use: make websites accessible to AI agents_](https://github.com/browser-use/browser-use)
+
+### Agent memory
+
+* [**Python**: _Letta (MemGPT): stateful agents with self-editing memory_](https://github.com/letta-ai/letta)
+* [**Python**: _mem0: a memory layer for AI agents_](https://github.com/mem0ai/mem0)
+
+### MCP SDKs
+
+* [**Python**: _MCP Python SDK_](https://github.com/modelcontextprotocol/python-sdk)
+* [**TypeScript**: _MCP TypeScript SDK_](https://github.com/modelcontextprotocol/typescript-sdk)
+
+### Evaluation frameworks
+
+* [**Python**: _Inspect: the UK AI Security Institute's eval framework_](https://github.com/UKGovernmentBEIS/inspect_ai)
+* [**Python**: _lm-evaluation-harness_](https://github.com/EleutherAI/lm-evaluation-harness)
+* [**Python**: _OpenAI Evals_](https://github.com/openai/evals)
+* [**TypeScript**: _promptfoo: test and red-team LLM apps_](https://github.com/promptfoo/promptfoo)
+
+### Framework courses
+
+* [**Python**: _Hugging Face LLM Course: the transformers, datasets and tokenizers libraries_](https://huggingface.co/learn/llm-course)
+* [**Python**: _Hugging Face Agents Course_](https://huggingface.co/learn/agents-course)
+* [**Python**: _AI Agents for Beginners (Microsoft)_](https://github.com/microsoft/ai-agents-for-beginners)
+* [**Python**: _GenAI Agents: tutorials from simple to advanced_](https://github.com/NirDiamant/GenAI_Agents)
+* [**Python**: _Anthropic Courses: prompt engineering, tool use, real-world prompting (archived)_](https://github.com/anthropics/courses)
+* [**Python**: _Claude Cookbooks: runnable recipes for RAG, tool use and agents_](https://github.com/anthropics/claude-cookbooks)
 
 ---
 
