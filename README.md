@@ -1,11 +1,10 @@
 <div align="center">
 
-# Build Your Own AI
+<img src="assets/banner.png" alt="Build Your Own AI: learn AI, LLMs and agents by building them from scratch" width="100%">
 
-**Learn AI, LLMs and agents by building them from scratch.**
+A curated, free and open-source list of **110+ step-by-step guides and small, readable codebases across 33 topics** for recreating the AI systems you use every day: from a 100-line autograd engine to a GPT, a RAG pipeline and a coding agent. Production frameworks that you use rather than build are kept apart at the end, under [Then use the real thing](#then-use-the-real-thing).
 
-A curated, free and open-source list of step-by-step guides and small, readable codebases for recreating the AI systems you use every day: from a 100-line autograd engine to a GPT, a RAG pipeline and a coding agent. Production frameworks that you use rather than build are kept apart at the end, under [Then use the real thing](#then-use-the-real-thing).
-
+[![Stars](https://img.shields.io/github/stars/Shashwat-19/build-your-own-ai?style=flat&logo=github)](https://github.com/Shashwat-19/build-your-own-ai/stargazers)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 [![Links](https://github.com/Shashwat-19/build-your-own-ai/actions/workflows/links.yml/badge.svg)](https://github.com/Shashwat-19/build-your-own-ai/actions/workflows/links.yml)
@@ -17,6 +16,8 @@ A curated, free and open-source list of step-by-step guides and small, readable 
 Every resource here is **free to read or watch**. Each entry is tagged with the language you will write, or **Explainer** for conceptual write-ups worth reading alongside the code. `[video]` marks video walkthroughs.
 
 ⭐ marks where to start in each section. Tags give difficulty (**Beginner** needs only Python, **Intermediate** assumes the basics from earlier sections, **Advanced** assumes solid ML or systems experience) and a rough number of hours to work through it once, left out where the length is unclear.
+
+If this list saves you time, **star the repo** so other learners can find it, and **watch → Releases** to hear when new sections land.
 
 ## Where to start
 
