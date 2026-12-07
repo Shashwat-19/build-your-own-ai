@@ -10,6 +10,8 @@ A resource should meet **all** of these:
 
 - **Free.** No paywall, no "free chapter then pay". Free books, courses, blog posts, videos and repositories are all fine. Companion code for a paid book is fine if the repo itself is complete and runnable.
 - **Builds something.** It walks you through implementing a system (a tokenizer, an agent loop, a vector index), or it is a small, readable codebase meant for learning. Pure API usage guides ("call `openai.chat.completions.create`") do not qualify.
+- **Frameworks go at the end.** Production frameworks, SDKs and courses about using them (LangChain, vLLM, an agent SDK) do not go in the main sections. If one is worth knowing, add it under **Then use the real thing**, grouped by category.
+- **Read-the-source repos must be small.** A "read the source" repository belongs in the main list only if the core is small enough to read end to end; otherwise it goes under **Then use the real thing**.
 - **Explainers are the exception.** A conceptual write-up can be listed as **Explainer** if it is widely used as the companion to building that thing (e.g. _The Illustrated Transformer_).
 - **Works today.** The link resolves, the code runs on a currently supported version of its framework, or the author notes how to adapt it.
 - **Not a duplicate.** Check the section first.
@@ -27,12 +29,16 @@ A resource should meet **all** of these:
 2. Add one line, matching this format exactly:
 
    ```markdown
-   * [**Language**: _Title of the tutorial_](https://link)
+   * [**Language**: _Title of the tutorial_](https://link) · Intermediate · 2h
    ```
 
    - Use the language the reader will write (`Python`, `TypeScript`, `C++`, `Rust`, `Go`, `C/CUDA`…), or `Explainer` for conceptual write-ups.
    - Append `` `[video]` `` for video content.
    - Keep the title close to the original; add a short clarifier after a colon if the title alone is vague.
+   - Add a difficulty tag: `Beginner` (needs only Python), `Intermediate` (assumes the basics from earlier sections) or `Advanced` (assumes solid ML or systems experience).
+   - Add a time tag (`· 2h`) only if you can estimate it from the resource itself: the length of a video or article. Leave it out for repositories, books and courses, or whenever you cannot tell.
+   - Do not add a ⭐. Each section has exactly one start-here pick, chosen by the maintainers.
+   - Entries under **Then use the real thing** take no tags.
 3. Within a section, keep **Explainer** entries first, then code entries roughly in the order a learner should tackle them (easiest first).
 4. Check your change locally (needs only Python 3):
 
@@ -40,7 +46,7 @@ A resource should meet **all** of these:
    python3 scripts/validate_readme.py README.md
    ```
 
-   It checks entry format, duplicate URLs and that every Contents anchor resolves. CI runs the same script on every pull request, plus a link checker.
+   It checks entry format and tags, duplicate URLs, one ⭐ per section and that every Contents anchor resolves. CI runs the same script on every pull request, plus a link checker.
 5. Open a pull request using the template. Keep one topic per PR so it is quick to review.
 
 ## Reporting a dead or outdated link
